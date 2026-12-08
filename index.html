@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World News Today | Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="topbar">
+        <div class="wrap topbar-inner">
+            <a href="#/">World News Today</a>
+            <nav class="topbar-links" id="topbar-links" aria-label="Site links"></nav>
+        </div>
+    </div>
+
+    <header class="masthead">
+        <div class="wrap masthead-inner">
+            <a class="logo" href="#/" aria-label="Home">
+                <span class="logo-mark">WNT</span>
+                <span>NEWS</span>
+            </a>
+
+            <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="primary-nav">
+                ☰ Menu
+            </button>
+
+            <form class="search" role="search" id="search-form">
+                <label class="visually-hidden" for="search-input">Search news</label>
+                <input
+                    id="search-input"
+                    type="text"
+                    list="suggest"
+                    placeholder="Search news, topics, people"
+                    required
+                >
+                <button type="submit" aria-label="Search">⌕</button>
+            </form>
+
+            <div class="header-actions" id="header-actions"></div>
+        </div>
+    </header>
+
+    <nav class="primarynav" id="primary-nav" aria-label="Primary">
+        <div class="wrap">
+            <ul id="nav"></ul>
+        </div>
+    </nav>
+
+    <div class="breaking">
+        <div class="wrap breaking-inner">
+            <span class="breaking-label">Breaking</span>
+            <p>
+                <a href="#/article/21">
+                    Finance ministers agree new framework on cross-border digital payments
+                    after two days of talks
+                </a>
+            </p>
+        </div>
+    </div>
+
+    <main id="main" class="wrap"></main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div>
+                <span class="logo-mark small">WNT</span>
+                <strong>NEWS</strong>
+            </div>
+
+            <div class="footer-cols" id="footer-cols"></div>
+
+            <p class="copyright">
+                This is a demo layout built for practice — not affiliated with any
+                news organisation. © 2026 World News Today.
+            </p>
+        </div>
+    </footer>
+
+    <datalist id="suggest"></datalist>
+    <div id="toast" class="toast" hidden></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
